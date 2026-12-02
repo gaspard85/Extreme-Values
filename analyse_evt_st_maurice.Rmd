@@ -295,7 +295,7 @@ lambda
 
 ```{r ajustement-gpd}
 # Ajustement d'une loi GPD aux excès
-gpd_fit <- fevd(data_exc$RR, threshold = u, type = "GP")
+gpd_fit <- fevd(data_exc$RR,threshold = u,type = "GP",time.units = paste0(n_exc / n_ans, "/year"))
 
 summary(gpd_fit)
 ```
